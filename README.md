@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi I'm nattapat | new c(-_-c)
 
-<!--
-**natblog/natblog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">🚀 • Teach •  • </h3>
 
-Here are some ideas to get you started:
+## ⚡ About Me
+- 🌍 I'm based in Oshawa is a city in Ontario, Canada
+- 💻  
+- 🧠 Focus: Python • AI • Cybersecurity   
+<img src="https://komarev.com/ghpvc/?username=natblog&label=Profile%20Views&color=0e75b6&style=flat" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+## 🧰 Tech Skill
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,vscode,obsidian" />
+    <!-- pytorch,flask,fastapi,django,mongodb,postgres,selenium -->
+    <br />
+    <img src="https://skillicons.dev/icons?i=aws,azure,git,github,docker" />
+    <!-- ,cloudflare,git,github,githubactions,docker -->
+    <br />
+    <img src="https://skillicons.dev/icons?i=windows,kali,linux,ubuntu" />
+    <br />
+  </a>
+</p>
+
+---
+## Blog posts notyet
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
+[//]: <> (This is also a comment.)
