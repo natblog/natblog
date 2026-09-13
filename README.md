@@ -3,10 +3,17 @@
 <h3 align="center">🚀 • Teach •  • </h3>
 
 ## ⚡ About Me
-- 🌍 I'm based in Oshawa is a city in Ontario, Canada
+- 🌍 Now ON, Canada
 - 💻 My website <a href="https://natblog.github.io/">GitHubPage</a>
-- 🧠 Focus: Python • AI • Cybersecurity   
+- 🧠 Focus: Python • AI • Cybersecurity
+
+<details>
+<summary> ⚡profile stats & links</summary>
+
+⚡website <a href="https://natblog.github.io/">GitHubPage</a>
+
 <img src="https://komarev.com/ghpvc/?username=natblog&label=Profile%20Views&color=0e75b6&style=flat" />
+</details>
 
 ---
 ## 🧰 Tech Skill
